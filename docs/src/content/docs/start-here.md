@@ -9,8 +9,8 @@ SynDiary is a local-first personal data store: one private place for the data yo
 
 ## Get the app
 
-- **Android:** get it on [Google Play](https://play.google.com/apps/testing/com.syndiary.coreapp).
-- **iOS:** get it on [TestFlight](https://testflight.apple.com/join/mf47MN6d).
+- **Android:** get it on [Google Play](https://play.google.com/store/apps/details?id=com.syndiary.coreapp).
+- **iOS:** get it on the [App Store](https://apps.apple.com/us/app/syndiary/id6748778069).
 
 ## First launch
 

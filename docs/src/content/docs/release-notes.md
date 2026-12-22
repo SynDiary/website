@@ -5,7 +5,7 @@ status: in-review
 platforms: [ios, android]
 ---
 
-SynDiary ships regularly through [Google Play](https://play.google.com/apps/testing/com.syndiary.coreapp) and [TestFlight](https://testflight.apple.com/join/mf47MN6d). Each store listing carries its own release notes for that update. This page collects the highlights across releases, newest first.
+SynDiary ships regularly through [Google Play](https://play.google.com/store/apps/details?id=com.syndiary.coreapp) and [the App Store](https://apps.apple.com/us/app/syndiary/id6748778069). Each store listing carries its own release notes for that update. This page collects the highlights across releases, newest first.
 
 ## Current release
 
