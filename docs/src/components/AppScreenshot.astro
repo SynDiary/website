@@ -6,37 +6,47 @@ interface Props {
   src: ImageMetadata;
   alt: string;
   caption: string;
+  /** Visible region in pixels of the original simulator screenshot. */
   cropHeight: number;
+  cropTop?: number;
 }
-const { src, alt, caption, cropHeight } = Astro.props;
+const { src, alt, caption, cropHeight, cropTop = 150 } = Astro.props;
 ---
 
-<figure class="backup-screenshot">
-  <a class="backup-screen" href={src.src} aria-label={`View full screenshot: ${alt}`} style={`aspect-ratio: ${src.width} / ${cropHeight}`}>
+<figure class="app-screenshot">
+  <a
+    class="app-screen"
+    href={src.src}
+    aria-label={`View full screenshot: ${alt}`}
+    style={{
+      aspectRatio: `${src.width} / ${cropHeight}`,
+      '--crop-top': `${-100 * cropTop / src.width}%`,
+    }}
+  >
     <Image src={src} alt={alt} width={720} loading="lazy" />
   </a>
   <figcaption>{caption}</figcaption>
 </figure>
 
 <style>
-  .backup-screenshot {
+  .app-screenshot {
     width: 100%;
     max-width: 26rem;
     margin: 1.5rem auto;
   }
-  .backup-screen {
+  .app-screen {
     display: block;
     overflow: hidden;
     border: 1px solid var(--sd-color-line);
     border-radius: var(--sd-radius-card);
     background: #f7f5ec;
   }
-  .backup-screen :global(img) {
+  .app-screen :global(img) {
     display: block;
     width: 100%;
     height: auto;
     max-width: none;
-    margin: -12.7226% 0 0;
+    margin: var(--crop-top) 0 0;
   }
   figcaption {
     margin-top: .6rem;
@@ -44,7 +54,7 @@ const { src, alt, caption, cropHeight } = Astro.props;
     line-height: 1.6;
     color: var(--sd-color-muted);
   }
-  .backup-screen:focus-visible {
+  .app-screen:focus-visible {
     outline: 3px solid var(--sd-color-link);
     outline-offset: 4px;
   }
