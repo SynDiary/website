@@ -6,7 +6,7 @@ platforms: [ios, android]
 lastVerified: "2026-11-11"
 ---
 
-import BackupScreenshot from '../../../components/BackupScreenshot.astro';
+import AppScreenshot from '../../../components/AppScreenshot.astro';
 import settings from '../../../assets/backup-guide/syndiary-settings-backup-restore.png';
 import menu from '../../../assets/backup-guide/syndiary-backup-restore-menu.png';
 import backup from '../../../assets/backup-guide/syndiary-backup-include-original-media.png';
@@ -41,15 +41,15 @@ Keep any recovery code separately. Be prepared to configure your preferences, re
 
 Go to **Settings → Back up & Restore → Back up**.
 
-<BackupScreenshot src={settings} cropHeight={530} alt="SynDiary Settings with Back up & Restore under Your data" caption="Open Back up & Restore in Settings." />
+<AppScreenshot src={settings} cropHeight={530} alt="SynDiary Settings with Back up & Restore under Your data" caption="Open Back up & Restore in Settings." />
 
-<BackupScreenshot src={menu} cropHeight={800} alt="Back up & Restore menu with Back up and Restore options" caption="Choose Back up to create an export. Restore opens a file you saved earlier." />
+<AppScreenshot src={menu} cropHeight={800} alt="Back up & Restore menu with Back up and Restore options" caption="Choose Back up to create an export. Restore opens a file you saved earlier." />
 
 ### 2. Choose the contents
 
 Leave **Include original media** on to include photos and audio. Turn it off only if you want a smaller, data-only JSON export.
 
-<BackupScreenshot src={backup} cropHeight={2240} alt="Back up screen showing the included data, exclusions, original media switch, and Back up now button" caption="Check what is included before starting. The backup file is not encrypted." />
+<AppScreenshot src={backup} cropHeight={2240} alt="Back up screen showing the included data, exclusions, original media switch, and Back up now button" caption="Check what is included before starting. The backup file is not encrypted." />
 
 ### 3. Create the file
 
@@ -73,7 +73,7 @@ Keep another copy in a protected location away from the device. Back up before r
 4. Choose **Add to SynDiary** and confirm.
 5. Keep the app open until the restore finishes. Review the results and check that the entries and media you need are available.
 
-<BackupScreenshot src={restore} cropHeight={1150} alt="Restore Data screen with the Choose backup file button" caption="Select a saved SynDiary export. The app shows what is inside before you confirm the restore." />
+<AppScreenshot src={restore} cropHeight={1150} alt="Restore Data screen with the Choose backup file button" caption="Select a saved SynDiary export. The app shows what is inside before you confirm the restore." />
 
 Restore accepts SynDiary backups. To import a Facebook or Instagram archive, use the separate [archive import guide](/managing-your-data/download-facebook-instagram/).
 
