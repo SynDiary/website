@@ -1,0 +1,70 @@
+---
+title: Change your view settings
+description: Switch between List, Cards, Grid, and Calendar in SynDiary. Group entries by date, change the sort order, and choose a display density.
+status: published
+platforms: [ios, android]
+lastVerified: "2026-12-23"
+---
+
+import AppScreenshot from '../../../components/AppScreenshot.astro';
+import ScreenshotGrid from '../../../components/ScreenshotGrid.astro';
+import menu from '../../../assets/using-syndiary/view-mode.png';
+import list from '../../../assets/using-syndiary/list.png';
+import cards from '../../../assets/using-syndiary/cards.png';
+import grid from '../../../assets/using-syndiary/grid.png';
+import newest from '../../../assets/using-syndiary/newest-grouped.png';
+import oldest from '../../../assets/using-syndiary/oldest-ungrouped.png';
+import compact from '../../../assets/using-syndiary/compact.png';
+import comfortable from '../../../assets/using-syndiary/comfortable.png';
+import calendar from '../../../assets/using-syndiary/calendar.png';
+
+Use **Calendar** to find the market you visited on a particular day, or **List** to scan the titles of your travel notes. You can change how entries appear without editing them.
+
+## Open View mode
+
+1. On the timeline, tap **Display mode** just to the left of **Collections** (the stacked bookmarks). Its icon matches the current view, so look for a list, two cards, a grid, or a calendar.
+2. Choose **List**, **Cards**, **Grid**, or **Calendar**. You can adjust the other settings while the menu stays open.
+3. Tap **×** or anywhere outside the menu to close it. Changes are saved as you make them.
+
+<AppScreenshot src={menu} cropTop={162} cropHeight={1269} alt="View mode menu with four layouts, Group by date, Sort order, and Display density" caption="The highlighted options show your current settings." />
+
+You can also open **Display mode** inside a [collection](/using-syndiary/collections/), next to the export button. The timeline and collections share these settings. If you choose **Grid** in one collection, you'll see **Grid** when you return to the timeline.
+
+## Choose a layout
+
+Here's how the same diary looks in each view. Tap any screenshot to see the full screen.
+
+<ScreenshotGrid>
+  <AppScreenshot src={list} cropTop={594} cropHeight={1224} alt="List with the Porto entries grouped under date headings" caption="List shows one row per entry. Scan titles, times, and short previews." />
+  <AppScreenshot src={cards} cropTop={594} cropHeight={1185} alt="Cards with a longer preview of Postcards from Porto" caption="Cards give each entry the full width. Read more of a note or see a larger photo." />
+  <AppScreenshot src={grid} cropTop={594} cropHeight={1326} alt="Grid of tiles with icons and short titles for Porto notes, events, and places" caption="Grid puts entries side by side. Look for a familiar thumbnail or entry type." />
+  <AppScreenshot src={calendar} cropTop={594} cropHeight={1404} alt="December calendar with marked dates and the selected day's entries below" caption="Calendar shows which days have entries. Tap a date to read that day's entries below the month." />
+</ScreenshotGrid>
+
+In **Calendar**, dots mark days with entries. Three dots mean three or more entries. Use the left and right arrows to move one month at a time, or tap the month and year to jump further. After you select another day, tap **Today** to return to the current date. The up arrow hides the month so you have more room for the day's entries.
+
+## Group by date and change the order
+
+**Group by date** adds a heading for each day in List, Cards, and Grid. Turn it off for a continuous list or grid. The switch disappears in Calendar because you've already chosen a day.
+
+Under **Sort order**, choose **Newest first** to catch up on recent entries or **Oldest first** to read from the beginning. In Calendar, this changes the order of entries within the selected day.
+
+You can combine these settings. To retrace a trip from the day you arrived, open its collection, choose **List**, and select **Oldest first**. Keep **Group by date** on for a day-by-day account or turn it off to read straight through.
+
+<ScreenshotGrid>
+  <AppScreenshot src={newest} cropTop={777} cropHeight={930} alt="December 23 heading above Postcards from Porto, Bolhão Market, and Sunrise walk" caption="Newest first, grouped by date. The last morning of the trip appears first." />
+  <AppScreenshot src={oldest} cropTop={777} cropHeight={1047} alt="First evening in Porto followed by São Bento Station, with dates on the rows and no headings" caption="Oldest first, without date headings. The trip begins with the evening you arrived." />
+</ScreenshotGrid>
+
+## Adjust display density
+
+**Display density** changes how much fits on the screen. You can switch back at any time.
+
+- **Compact** reduces the space between entries. Try it when you're scanning a long list.
+- **Default** restores the usual spacing without changing your layout or sort order.
+- **Comfortable** adds space and makes previews larger. In List and Cards, longer titles and notes have room for more lines.
+
+<ScreenshotGrid>
+  <AppScreenshot src={compact} cropTop={594} cropHeight={1092} alt="Compact List with small icons and closely spaced rows" caption="Compact fits more entries in the same space." />
+  <AppScreenshot src={comfortable} cropTop={594} cropHeight={1092} alt="Comfortable List with larger icons and more lines of text per entry" caption="Comfortable shows more of each note." />
+</ScreenshotGrid>

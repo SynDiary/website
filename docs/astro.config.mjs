@@ -40,7 +40,14 @@ export default defineConfig({
       // "Developers" is intentionally absent until a public integration surface exists.
       sidebar: [
         { label: 'Start here', slug: 'start-here' },
-        { label: 'Using SynDiary', slug: 'using-syndiary' },
+        {
+          label: 'Using SynDiary',
+          items: [
+            { label: 'Overview', slug: 'using-syndiary' },
+            { label: 'Collections', slug: 'using-syndiary/collections' },
+            { label: 'View settings', slug: 'using-syndiary/view-settings' },
+          ],
+        },
         {
           label: 'Managing your data',
           items: [

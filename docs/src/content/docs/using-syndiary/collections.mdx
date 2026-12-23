@@ -1,0 +1,78 @@
+---
+title: Organize entries with Collections
+description: Group notes, places, and events in SynDiary. Add or remove entries, control what appears on the timeline, and keep your entries when you delete a collection.
+status: published
+platforms: [ios, android]
+lastVerified: "2026-12-23"
+---
+
+import AppScreenshot from '../../../components/AppScreenshot.astro';
+import collections from '../../../assets/using-syndiary/collections.png';
+import editor from '../../../assets/using-syndiary/new-collection.png';
+import picker from '../../../assets/using-syndiary/select-entries.png';
+import hidden from '../../../assets/using-syndiary/hidden-entries.png';
+import deletion from '../../../assets/using-syndiary/delete-collection.png';
+import trip from '../../../assets/using-syndiary/porto.png';
+
+A collection groups entries you want to revisit together. The same entry can belong to several collections. For example, you can add "A bridge in pencil" to both **Porto** and **Sketchbook**. Edit the note once and you'll see the change in both places.
+
+## When to use a collection
+
+- **Keep a travel diary.** Gather a market you visited, a workshop you attended, and the notes you wrote on the train home. Read them oldest first to retrace the trip.
+- **Follow a project.** Collect sketches and progress notes over several months. Add entries as you go, then open the collection to see what's changed since the first draft.
+- **Build a reading list.** Keep book recommendations alongside places to find them. Remove a recommendation when you've read the book and keep the original note in your diary.
+
+## Create a collection
+
+On the timeline, tap **Collections** (the stacked bookmarks near the top right), then tap **+**. You can also choose **Add Entry → Collection** at the bottom of the timeline.
+
+<AppScreenshot src={collections} cropTop={162} cropHeight={774} alt="Collections screen with a plus button above Sketchbook and Reading list" caption="Use the plus button to start a new collection, or tap a name to open one." />
+
+1. Enter a **Title**, such as "Porto". You can also add a description and choose a color and an icon.
+2. Leave **Hide entries in timeline** off if you want to see the entries on your timeline as well.
+3. Tap **Add entries**. You can also **Save** an empty collection and fill it later.
+
+<AppScreenshot src={editor} cropTop={162} cropHeight={2154} alt="New collection form for Porto with a title, color, icon, timeline switch, and Add entries button" caption="The timeline switch applies to every entry in this collection." />
+
+In **Select entries**, tap each entry you want to include. Use the search field to find older entries. The number on **Done** counts all your selections, including those outside the current search.
+
+<AppScreenshot src={picker} cropTop={435} cropHeight={1731} alt="Select entries screen showing checked notes, places, and events from Porto" caption="Tap a checked entry again to deselect it." />
+
+Tap **Done** to return to the form, then **Save** to open the collection.
+
+## Update a collection
+
+Open **Collections**, tap the collection, then tap **Edit** (the pencil).
+
+- To add more entries, tap **Add entries**, make your selections, and tap **Done**.
+- To remove an entry, tap the circled minus beside it. The entry stays in your diary and in any other collections.
+
+Tap **Save** to finish. To read the collection in a different order or browse by day, open [view settings](/using-syndiary/view-settings/).
+
+<AppScreenshot src={trip} cropTop={162} cropHeight={1269} alt="Porto collection showing its entries and the display, export, edit, and delete buttons" caption="Tap an entry to read it. Use the pencil to change the collection itself." />
+
+## Why did an entry disappear from my timeline?
+
+Look for a crossed-out eye beside the collection name in **Collections**. That means its entries are hidden from the timeline. You can still read them inside the collection.
+
+<AppScreenshot src={hidden} cropTop={162} cropHeight={750} alt="Crossed-out eye beside Porto, with no eye beside Sketchbook" caption="The crossed-out eye shows that Porto hides its entries from the timeline." />
+
+To show the entries again, open the collection and tap **Edit**. Turn off **Hide entries in timeline** and tap **Save**. If the entry belongs to several collections, check each one. It stays off the timeline while any of them has the switch turned on.
+
+Use **Settings → Hide collection entries** to set the default for new collections. Existing collections keep their own settings.
+
+## Save or share a collection
+
+Open the collection and tap **Export collection** (the arrow pointing up). Leave **Include original media** on for a ZIP with photos, videos, and audio, or turn it off for a smaller JSON file without the original media.
+
+Tap **Export** and review the warning. The file is unencrypted. Anyone who opens it can read the entries, even those hidden from the timeline. When **Export ready** appears, choose **Save to device** or **Share**. To save your whole diary, [make a backup](/managing-your-data/back-up-and-restore/) instead.
+
+## Delete a collection and keep the entries
+
+Open the collection, tap the trash can, leave **Also delete entries in this collection** unchecked, and tap **Delete**.
+
+<AppScreenshot src={deletion} cropTop={911} cropHeight={883} alt="Delete collection dialog with Also delete entries in this collection unchecked" caption="Leave the box empty to keep your entries." />
+
+:::caution
+Checking **Also delete entries in this collection** deletes the entries themselves, even if they also belong to other collections.
+:::

@@ -1,6 +1,6 @@
 ---
 title: Using SynDiary
-description: Day-to-day guides for the timeline, adding entries, AI chat, reports, and settings.
+description: Day-to-day guides for the timeline, collections, view settings, adding entries, AI chat, reports, and settings.
 status: in-review
 platforms: [ios, android]
 ---
@@ -9,9 +9,10 @@ Everyday guides for working with SynDiary once you're set up.
 
 ## The timeline
 
-The timeline is your home screen. Every entry you've added is grouped under date headers, so you can scroll back through your life in order. Each row shows a small icon for the entry's type, a headline, a short teaser of the content, and a meta line with the date, time, and type.
+The timeline is your home screen. Search or filter it to narrow down what you see, or pull down to refresh. Tap an entry to open its details, including any photos, revision history, and metadata.
 
-A search field with filter controls sits above the list, so you can narrow the timeline down to what you're looking for. Pull down to refresh the list. Tap any row to open the entry's detail page, where you'll find a photo carousel if the entry has images, a revision history of your edits, and a metadata sheet with the entry's underlying details.
+- [Organize entries with Collections](/using-syndiary/collections/) to keep a trip, project, or reading list together.
+- [Change your view settings](/using-syndiary/view-settings/) to switch between List, Cards, Grid, and Calendar, adjust spacing, or read from oldest to newest.
 
 ## Adding entries
 
